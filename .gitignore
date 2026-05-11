@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Java / Maven build output
+target/
+*.class
+
+# Logs and runtime output
+*.log
+logs/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env / local config
+.env
+.env.*
+
+# Redis runtime dump/logs
+redis/**/dump.rdb
+redis/**/*.log
